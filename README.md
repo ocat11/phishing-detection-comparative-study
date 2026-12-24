@@ -73,7 +73,6 @@ Python, Pandas, NumPy, Scikit-learn, PyTorch, OpenCV, BeautifulSoup, Matplotlib.
 ## Resources
 
 - **Dataset:** [Download from Zenodo](https://zenodo.org/records/25540022)
-- **Research Paper:** [Read the Full Research Paper](Research_Paper.pdf)
 
 ## Author
 OSAMA KHALID 欧默尔 109
