@@ -1,5 +1,3 @@
-# phishing-detection-comparative-study
-A comparative study of phishing website detection using visual features, URL-based analysis, HTML features, and machine learning and deep learning models.
 # Phishing Website Detection: A Comparative Study Using Visual, URL, and HTML Features
 
 ## Overview
